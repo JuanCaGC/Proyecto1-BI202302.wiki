@@ -2,7 +2,8 @@
 
 ## Integrantes
 - Carlos Julio Pinto Rodriguez  
-- Juan Camilo Gonzalez Cabrera 201911030
+- Juan Camilo Gonzalez Cabrera 
+- Laura Daniela Arias Flórez
 
 ## Entregables
 
@@ -16,12 +17,12 @@
 
 ### Modelos Analíticos 
 
-- Código fuente del proyecto: [Repositorio GitHub](enlace_al_repositorio_github)
+- Código fuente del proyecto: [Repositorio GitHub](https://github.com/JuanCaGC/Proyecto1-BI202302/blob/main/Proyecto1/Proyecto1.ipynb)
 - Instrucciones para ejecutar los modelos analíticos.
 
-### Datos de Prueba 
+### Datos con predicción
 
-- [Descargar Datos de Prueba (CSV)](enlace_a_los_datos_de_prueba.csv)
+- [Datos con la predicción](https://github.com/JuanCaGC/Proyecto1-BI202302/blob/main/Proyecto1/Data/SinEtiquetatest_cat_345_predictions.csv)
 
 ### Sustentación del Proyecto 
 
