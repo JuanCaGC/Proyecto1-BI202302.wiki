@@ -22,7 +22,7 @@
 
 ### Datos con predicción
 
-- [Datos con la predicción](https://github.com/JuanCaGC/Proyecto1-BI202302/blob/main/Proyecto1/Data/SinEtiquetatest_cat_345_predictions.csv)
+- [Enlace a los datos con la predicción](https://github.com/JuanCaGC/Proyecto1-BI202302/blob/main/Proyecto1/Data/SinEtiquetatest_cat_345_predictions.csv)
 
 ### Sustentación del Proyecto 
 
