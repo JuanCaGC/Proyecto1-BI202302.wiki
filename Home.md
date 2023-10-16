@@ -18,7 +18,6 @@
 ### Modelos Analíticos 
 
 - [Enlace al notebook con el modelo](https://github.com/JuanCaGC/Proyecto1-BI202302/blob/main/Proyecto1/Proyecto1.ipynb)
-- Instrucciones para ejecutar los modelos analíticos:
 
 ### Datos con predicción
 
