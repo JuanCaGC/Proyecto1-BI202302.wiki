@@ -9,7 +9,7 @@
 
 ### Documento del Proyecto 
 
-- [Enlace al Documento del Proyecto (PDF)](enlace_al_documento.pdf)
+- [Enlace al Documento del Proyecto (PDF)](https://github.com/JuanCaGC/Proyecto1-BI202302/blob/main/Entregables/Proyecto%20%20Parte%201.pdf)
 
 ### Resultados del Proyecto 
 
@@ -24,6 +24,3 @@
 
 - [Enlace a los datos con la predicción](https://github.com/JuanCaGC/Proyecto1-BI202302/blob/main/Proyecto1/Data/SinEtiquetatest_cat_345_predictions.csv)
 
-### Sustentación del Proyecto 
-
-- Resumen de la sustentación del proyecto y evaluación del aporte de cada integrante.
