@@ -13,7 +13,7 @@
 
 ### Resultados del Proyecto 
 
-- [Enlace al Video de Resultados](enlace_al_video)
+- [Enlace al Video de Resultados](https://clipchamp.com/watch/y5bhvX776R4)
 
 ### Modelos Analíticos 
 
