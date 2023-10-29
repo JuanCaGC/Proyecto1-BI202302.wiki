@@ -14,7 +14,7 @@
 ### Resultados del Proyecto (Videos)
 
 - [Enlace al Video de Resultados](https://clipchamp.com/watch/y5bhvX776R4)
-- [Enlace al Video de uso de la aplicación](https://clipchamp.com/watch/y5bhvX776R4)
+- [Enlace al Video de uso de la aplicación](https://uniandes-my.sharepoint.com/:v:/g/personal/jc_gonzalezc20_uniandes_edu_co/EXvG4iqK1ixItoxXZwoOXaIBaNaDix6fmb-_-uD21sJwKg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=7AZD1A)
 ### Modelos Analíticos 
 
 - [Enlace al notebook con el modelo](https://github.com/JuanCaGC/Proyecto1-BI202302/blob/main/Proyecto1/Proyecto1.ipynb)
