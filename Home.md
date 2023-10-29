@@ -3,7 +3,7 @@
 ## Integrantes
 - Carlos Julio Pinto Rodriguez  
 - Juan Camilo Gonzalez Cabrera 
-- Laura Daniela Arias Flórez
+
 
 ## Entregables
 
